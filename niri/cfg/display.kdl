@@ -7,11 +7,11 @@
 output "eDP-1" {
   mode "2560x1440@120.000"
   scale 2
-  position x=240 y=1080
+  position x=0 y=360
 }
 
 output "DP-4" {
   mode "3840x2160@59.997"
   scale 2
-  position x=0 y=0
+  position x=1280 y=0
 }
